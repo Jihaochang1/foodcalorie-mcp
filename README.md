@@ -342,7 +342,11 @@ ruff format src/
 ## 🤝 联系
 
 - GitHub Issues：<https://github.com/Jihaochang1/foodcalorie-mcp/issues>（48 小时内回复，付费用户优先）
-- 邮件：`jihaochang1@github.com`（购买 / 定制 / 合作）
+- 邮件：**`358550956@qq.com`**（购买 / 定制 / 合作 / 付款后交付）
+
+  > ⚠️ 请直接发这个 QQ 邮箱。`jihaochang1@github.com` 是 GitHub 的 noreply 地址，无法接收外部来信——如你曾发到该地址未收到回复，请改发上面的邮箱。
+
+  > 付款后请把订单截图或交易号发来，标题写「FCPRO付款」，我会发送专属数据包与许可密钥（24 小时内）。
 
 ---
 
