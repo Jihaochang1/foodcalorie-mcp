@@ -9,7 +9,9 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![PyPI version](https://img.shields.io/pypi/v/foodcalorie-mcp.svg)](https://pypi.org/project/foodcalorie-mcp/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/foodcalorie-mcp.svg)](https://pypi.org/project/foodcalorie-mcp/)
-[![Glama](https://glama.ai/mcp/servers/Jihaochang1/foodcalorie-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Jihaochang1/foodcalorie-mcp)
+[![Glama](https://glama.ai/mcp/servers/Jihaochang1/foodcalorie-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Jihaochang1/foodcalorie-mcp)
+
+[![FoodCalorie China MCP server](https://mcprush.com/badge/foodcalorie-china-mcp/card.svg)](https://mcprush.com/to/foodcalorie-china-mcp?ref=badge)
 
 **[English](#english) · [中文](#中文)**
 
