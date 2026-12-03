@@ -349,7 +349,16 @@ ruff format src/
   > ⚠️ 请直接发这个 QQ 邮箱。`jihaochang1@github.com` 是 GitHub 的 noreply 地址，无法接收外部来信——如你曾发到该地址未收到回复，请改发上面的邮箱。
 
   > 付款后请把订单截图或交易号发来，标题写「FCPRO付款」，我会发送专属数据包与许可密钥（24 小时内）。
-
+## 🛠️ Also by Jihaochang1
+
+
+| Repo | What it does |
+|------|-------------|
+| [stealth-browser-mcp](https://github.com/Jihaochang1/stealth-browser-mcp) | Headless browser automation via CDP |
+| [cve-mcp-server](https://github.com/Jihaochang1/cve-mcp-server) | CVE security intelligence for Claude |
+| [mcd-mcp-server](https://github.com/Jihaochang1/mcd-mcp-server) | McDonald's China menu data guide |
+
+
 ---
 
 *数据能不编就不编，编一次就没人再信了。* 🥗
